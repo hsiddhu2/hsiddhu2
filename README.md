@@ -143,7 +143,7 @@ current_focus:
 
 ## 🎥 Latest YouTube Videos
 
-<!-- YOUTUBE:START -->- [re:Seat: an MCP server that turns your AI&#39;s re:Invent plan into booked seats](https://www.youtube.com/watch?v=sthXh_hmJWA)- [RAG Explained in 60 Seconds: Retrieval-Augmented Generation Basics #retrievalaugmentedgeneration](https://www.youtube.com/shorts/is4oNIBcV4U)- [AWS Lambda Durable Functions - No more Lamba 15 minsLIMIT… #aws #awslambda #cloudwithharry](https://www.youtube.com/shorts/L7ozmopl9GA)- [What is a Retrieval Augmented Generation or A RAG? #RAG #AITechnology #MachineLearning #generativeai](https://www.youtube.com/shorts/L_zPnhcwRnA)- [Most Architects Get This Wrong! API Gateway vs ALB &lpar;AWS Explained&rpar;](https://www.youtube.com/watch?v=HIC1RG2qZ_E)<!-- YOUTUBE:END -->
+<!-- YOUTUBE:START -->- [Sexton: your dependencies are a graveyard | Kiroween 2026 demo](https://www.youtube.com/watch?v=xQ5Zzx6Fv0k)- [Sexton: your dependencies are a graveyard | Kiroween 2026 demo](https://www.youtube.com/watch?v=ph30FqN30CQ)- [re:Seat: an MCP server that turns your AI&#39;s re:Invent plan into booked seats](https://www.youtube.com/watch?v=sthXh_hmJWA)- [RAG Explained in 60 Seconds: Retrieval-Augmented Generation Basics #retrievalaugmentedgeneration](https://www.youtube.com/shorts/is4oNIBcV4U)- [AWS Lambda Durable Functions - No more Lamba 15 minsLIMIT… #aws #awslambda #cloudwithharry](https://www.youtube.com/shorts/L7ozmopl9GA)<!-- YOUTUBE:END -->
 
 ## 🗺️ Visitor Map
 
